@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Explore technical systems and diagrams supplied by Eagle Rocketry at Cal State LA." />
+  <link rel="icon" type="image/svg+xml" href="/icons/eagle-rocketry-mark.svg" />
+  <title>Projects | Eagle Rocketry</title>
+  <link rel="stylesheet" crossorigin href="/assets/BJR7EA8e.css" />
+  <link rel="stylesheet" href="/assets/eagle-theme.css?v=24" />
+  <link rel="stylesheet" href="/assets/eagle-projects.css?v=16" />
+</head>
+<body class="projects-page bg-black text-white">
+  <a class="skip-link" href="#projects-main">Skip to projects</a>
+  <div class="page-progress" aria-hidden="true"><span></span></div>
+
+  <nav class="content-wrapper fixed z-11 flex justify-between p-border w-full left-1/2 -translate-x-1/2 projects-nav">
+    <a href="/" class="go-to-homepage eagle-wordmark" aria-label="Eagle Rocketry homepage">
+      <img class="eagle-wordmark-mark" src="/icons/eagle-rocketry-mark.svg" alt="" />
+      <span class="eagle-wordmark-copy"><strong>Eagle Rocketry</strong><small>Cal State LA</small></span>
+    </a>
+    <div class="text-white flex gap-x-border text-fluid-base">
+      <a href="/projects/" class="projects-nav-link" aria-current="page">Projects</a>
+      <a href="https://discord.gg/wrmsTnnNCS" target="_blank" rel="noopener noreferrer">Contact</a>
+    </div>
+  </nav>
+
+  <main id="projects-main">
+    <section class="projects-hero" aria-labelledby="projects-title">
+      <img class="projects-hero-image" src="/images/projects/team/engine-test.webp" alt="Eagle Rocketry test firing" />
+      <div class="projects-hero-shade" aria-hidden="true"></div>
+      <div class="projects-hero-copy">
+        <p class="eyebrow">Technical Work</p>
+        <h1 id="projects-title">Projects</h1>
+        <p>Explore the system architecture and control logic documented by Eagle Rocketry.</p>
+      </div>
+      <nav class="project-selector" aria-label="Project chapters">
+        <a href="#liquid-feed"><span>01</span><strong>Liquid Feed System</strong></a>
+        <a href="#flight-operations"><span>02</span><strong>Flight Operations Logic</strong></a>
+        <a href="#solid-motor"><span>03</span><strong>Solid Motor System</strong></a>
+      </nav>
+    </section>
+
+    <nav class="chapter-rail" aria-label="Jump to a project chapter">
+      <a href="#liquid-feed" data-chapter-link="liquid-feed"><span>01</span>Liquid</a>
+      <a href="#flight-operations" data-chapter-link="flight-operations"><span>02</span>Operations</a>
+      <a href="#solid-motor" data-chapter-link="solid-motor"><span>03</span>Solid</a>
+    </nav>
+
+    <section class="project-chapter" id="liquid-feed" data-project-chapter>
+      <div class="chapter-intro">
+        <div class="chapter-copy">
+          <p class="chapter-number">01 / Liquid Rocket Project</p>
+          <h2>Liquid Feed<br />System</h2>
+          <p>The feed-system diagram documents the connections between stored propellants, pressure regulation, valves, instrumentation, and the chamber.</p>
+        </div>
+        <figure class="chapter-photo chapter-photo-liquid">
+          <img src="/images/projects/team/liquid-workshop.jpg" alt="Eagle Rocketry members working with components in the workshop" loading="lazy" decoding="async" />
+          <figcaption>Workshop preparation</figcaption>
+        </figure>
+      </div>
+      <article class="diagram-feature">
+        <header class="diagram-heading">
+          <div><p>System Architecture</p><h3>Liquid Feed System</h3></div>
+          <button class="inspect-button" type="button" data-inspect-diagram data-src="/images/projects/liquid-feed-system.svg" data-title="Liquid Feed System">Inspect Diagram <span aria-hidden="true">↗</span></button>
+        </header>
+        <div class="diagram-preview diagram-preview-light" tabindex="0" role="button" aria-label="Open Liquid Feed System diagram" data-inspect-diagram data-src="/images/projects/liquid-feed-system.svg" data-title="Liquid Feed System"><img src="/images/projects/liquid-feed-system.png" alt="Liquid rocket feed-system schematic" loading="lazy" decoding="async" /></div>
+        <p class="diagram-note">Select Inspect Diagram to zoom and move through the full-resolution schematic.</p>
+      </article>
+    </section>
+
+    <section class="project-chapter project-chapter-dark" id="flight-operations" data-project-chapter>
+      <div class="chapter-intro chapter-intro-reverse">
+        <div class="chapter-copy">
+          <p class="chapter-number">02 / Control Sequence</p>
+          <h2>Flight Operations<br />Logic</h2>
+          <p>The developing logic diagram connects pressure conditions with relay actions, system unlock, and ignition. The control-panel sequence remains a work in progress.</p>
+          <span class="status-badge">Work in Progress</span>
+        </div>
+        <figure class="chapter-photo chapter-photo-operations">
+          <img src="/images/projects/team/flight-operations.jpg" alt="Eagle Rocketry members participating in a team presentation" loading="lazy" decoding="async" />
+          <figcaption>Team design discussion</figcaption>
+        </figure>
+      </div>
+      <article class="diagram-feature">
+        <header class="diagram-heading">
+          <div><p>Control Logic</p><h3>Flight Operations</h3></div>
+          <button class="inspect-button" type="button" data-inspect-diagram data-src="/images/projects/flight-operations-logic.svg" data-title="Flight Operations Logic" data-initial-zoom="1.75">Inspect Diagram <span aria-hidden="true">↗</span></button>
+        </header>
+        <div class="diagram-preview diagram-preview-dark diagram-preview-full" tabindex="0" role="button" aria-label="Open Flight Operations Logic diagram" data-inspect-diagram data-src="/images/projects/flight-operations-logic.svg" data-title="Flight Operations Logic" data-initial-zoom="1.75"><img src="/images/projects/flight-operations-logic.png" alt="Developing flight-operations logic diagram showing pressure conditions, relay actions, unlock, and ignition" loading="lazy" decoding="async" /></div>
+        <p class="diagram-note">The diagram is presented as work in progress.</p>
+      </article>
+    </section>
+
+    <section class="project-chapter" id="solid-motor" data-project-chapter>
+      <div class="chapter-intro">
+        <div class="chapter-copy">
+          <p class="chapter-number">03 / System Diagram</p>
+          <h2>Solid Motor<br />System</h2>
+          <p>This documented architecture connects onboard video, radio control, power, recovery, motor control, and two servos. It is a mini project for members interested in exploring solid-motor rocketry.</p>
+        </div>
+        <figure class="chapter-photo chapter-photo-landscape">
+          <img src="/images/projects/team/solid-field-team.webp" alt="Eagle Rocketry members together at a field test" loading="lazy" decoding="async" />
+          <figcaption>Field team</figcaption>
+        </figure>
+      </div>
+      <article class="diagram-feature">
+        <header class="diagram-heading">
+          <div><p>Vehicle Architecture</p><h3>Solid Motor System</h3></div>
+          <button class="inspect-button" type="button" data-inspect-diagram data-src="/images/projects/solid-motor-system.png" data-title="Solid Motor System" data-initial-zoom="2.25">Inspect Diagram <span aria-hidden="true">↗</span></button>
+        </header>
+        <div class="diagram-preview diagram-preview-dark diagram-preview-portrait diagram-preview-full" tabindex="0" role="button" aria-label="Open Solid Motor System diagram" data-inspect-diagram data-src="/images/projects/solid-motor-system.png" data-title="Solid Motor System" data-initial-zoom="2.25"><img src="/images/projects/solid-motor-system.png" alt="Solid rocket system diagram showing camera, radio control, power, recovery, motor, and two servos" loading="lazy" decoding="async" /></div>
+        <p class="diagram-note">Select Inspect Diagram to view the full system relationships.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="projects-footer">
+    <a href="/" class="eagle-wordmark" aria-label="Eagle Rocketry homepage">
+      <img class="eagle-wordmark-mark" src="/icons/eagle-rocketry-mark.svg" alt="" />
+      <span class="eagle-wordmark-copy"><strong>Eagle Rocketry</strong><small>Cal State LA</small></span>
+    </a>
+    <p>Technical diagrams and photographs supplied by Eagle Rocketry.</p>
+  </footer>
+
+  <dialog class="diagram-modal" id="diagram-modal" aria-labelledby="diagram-modal-title">
+    <div class="diagram-modal-shell">
+      <header class="diagram-modal-header">
+        <div><p>Diagram Inspection</p><h2 id="diagram-modal-title">Diagram</h2></div>
+        <div class="diagram-modal-actions">
+          <div class="diagram-zoom-controls" aria-label="Diagram zoom controls">
+            <button type="button" data-modal-zoom="out" aria-label="Zoom out">−</button>
+            <output data-modal-readout aria-live="polite">100%</output>
+            <button type="button" data-modal-zoom="in" aria-label="Zoom in">+</button>
+          </div>
+          <button class="diagram-modal-reset" type="button" data-modal-reset>Reset view</button>
+          <button class="diagram-modal-close" type="button" data-modal-close aria-label="Close diagram viewer">Close</button>
+        </div>
+      </header>
+      <div class="diagram-modal-stage" data-modal-stage tabindex="0" aria-label="Scrollable diagram canvas"><div class="diagram-modal-canvas" data-modal-canvas><img src="" alt="" data-modal-image /></div></div>
+      <p class="diagram-modal-help">Scroll or drag to move around. Use the controls or Ctrl + mouse wheel to zoom. Click outside, press Escape, or select Close to return.</p>
+    </div>
+  </dialog>
+
+  <div id="loader" class="h-dvh w-full fixed top-0 left-0 z-10">
+    <div class="background absolute size-full bg-black"></div>
+    <img class="rocket absolute top-1/2 -translate-y-1/2 left-0 w-30 -translate-x-30" src="/icons/rocket-loader.svg" alt="rocket loader icon" />
+    <div class="rocket-flame absolute top-1/2 -translate-y-1/2 w-full h-full -translate-x-full bg-white"></div>
+    <div class="black-overlay absolute size-full inset-0 scale-y-0 bg-black"></div>
+  </div>
+
+  <script src="/assets/eagle-projects-page.js?v=12"></script>
+  <script type="module" src="/assets/eagle-projects-entry.js?v=5"></script>
+  <script type="module" src="/assets/eagle-home-route-transition.js?v=9"></script>
+</body>
+</html>
