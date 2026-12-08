@@ -6,6 +6,7 @@
 /local-working-files/
 
 # Invalid local fallback assets; the published experience uses the tracked set
+/club-website/favicon.ico
 /club-website/models/lights/Light_04.glb
 /club-website/models/lights/Light_05.glb
 /club-website/models/lights/Light_06.glb
