@@ -1,0 +1,7 @@
+EAGLE ROCKETRY WEBSITE ARCHIVE
+
+original-wiki-website
+  Exact preserved copy of the original website that existed before the redesign work.
+  Its internal filenames, file contents, links, and asset structure should not be edited.
+
+This archive is historical material only. It is not used by the current website or deployment workflow.
